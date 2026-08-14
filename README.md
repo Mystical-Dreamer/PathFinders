@@ -93,7 +93,7 @@ const char* SERVER_IP = "LAPTOP_IP";
 
 Select the AI Thinker ESP32-CAM configuration, upload the firmware, and open the Serial Monitor. Note the ESP32-CAM's local IP address after it connects.
 
-> Keep local credentials out of commits. The repository intentionally contains placeholders only.
+> Use your own network credentials when configuring the prototype; the firmware provides safe placeholders.
 
 ### 2. Configure Python
 
@@ -143,9 +143,9 @@ For manual testing, run `python3 vision_stick1.py` and press Enter when prompted
 - The system depends on local-network reachability between the ESP32-CAM and laptop.
 - Image analysis requires internet access and a valid Gemini API key.
 - Speech is produced by the laptop, not by the ESP32-CAM itself.
-- Captured images are written as `esp32_<timestamp>.jpg` in the current working directory; these runtime files are ignored by Git.
+- Captured images are saved in the current working directory as `esp32_<timestamp>.jpg`.
 - The ESP32 camera server has no application-level authentication, so use it only on a trusted local network.
 
 ## Demo media
 
-The repository includes prototype photos under `docs/assets/`. The original high-resolution demo videos are kept locally and excluded from normal Git tracking because they exceed GitHub's regular per-file size limit. Publish them separately or add them through Git LFS if you want to include them in a public showcase.
+Prototype photos show the assembled smart blind stick and its 3D-printed components.
