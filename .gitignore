@@ -1,0 +1,28 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# Local environment values
+.env
+.env.*
+!.env.example
+
+# Runtime output
+esp32_*.jpg
+*.log
+*.tmp
+*.temp
+
+# Local showcase videos exceed GitHub's regular file-size limit.
+# Keep them local, use Git LFS, or host them separately before publishing.
+docs/assets/prototype-demo-1.mp4
+docs/assets/prototype-demo-2.mp4
